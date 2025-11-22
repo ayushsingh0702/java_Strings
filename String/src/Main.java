@@ -32,8 +32,30 @@ class Main{
         String[] str=name.split("_");
         System.out.println(Arrays.toString(str));
 
-//        name="    ayush_ki_jai";
-//        System.out.println(name.trim());
+        name="    ayush_ki_jai";
+        System.out.println(name.trim());
+        name=name.trim();
+
+        for(String x:str){
+            System.out.println(x);
+        }
+
+
+        // stringbuilder
+        StringBuilder sc=new StringBuilder(name);
+
+        //append
+        System.out.println(sc.append("_jai_do_bar"));
+        //insert
+        System.out.println(sc.insert(0,"A"));
+        //replace
+        System.out.println(sc.replace(1,5,"ayush"));
+        //sb.delete
+        System.out.println(sc.delete(0,0));
+        //sout
+        System.out.println(sc.reverse());
+        //length
+        System.out.println(sc.length());
 
 
     }
